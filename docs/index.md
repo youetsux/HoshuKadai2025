@@ -1,3 +1,8 @@
+---
+layout: default
+permalink: /
+---
+
 # 砲台ゲーム - ゲーム数学補習課題
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -27,23 +32,23 @@ DxLibを使った砲台ゲームを作成しながら、ベクトル演算と放
 この課題を通して、以下の数学的概念を実践的に学習します：
 
 ### 三角関数
-- 角度（ラジアン）から方向ベクトル $(\cos\theta, \sin\theta)$ への変換
+- 角度（ラジアン）から方向ベクトル $$(\cos\theta, \sin\theta)$$ への変換
 - 度とラジアンの変換
 
 ### ベクトル演算
-- ベクトルの加算: $\vec{a} + \vec{b}$
-- ベクトルの減算: $\vec{a} - \vec{b}$
-- スカラー倍: $k \cdot \vec{v}$
-- ベクトルの長さ: $\|\vec{v}\| = \sqrt{v\_x^2 + v\_y^2}$
+- ベクトルの加算: $$\vec{a} + \vec{b}$$
+- ベクトルの減算: $$\vec{a} - \vec{b}$$
+- スカラー倍: $$k \cdot \vec{v}$$
+- ベクトルの長さ: $$\Vert \vec{v}\Vert = \sqrt{v_x^2 + v_y^2}$$
 
 ### 物理シミュレーション
-- 等速運動: $\vec{p}_{\text{new}} = \vec{p}\_{\text{old}} + \vec{v}$
-- 加速度運動: $\vec{v}\_{\text{new}} = \vec{v}\_{\text{old}} + \vec{a}$
+- 等速運動: $$\vec{p}_{\text{new}} = \vec{p}_{\text{old}} + \vec{v}$$
+- 加速度運動: $$\vec{v}_{\text{new}} = \vec{v}_{\text{old}} + \vec{a}$$
 - 重力による放物線運動
 
 ### 当たり判定
 - 2点間の距離
-- 円同士の衝突判定: $\text{distance} \leq r_1 + r_2$
+- 円同士の衝突判定: $$\text{distance} \leq r_1 + r_2$$
 
 ---
 
@@ -185,9 +190,9 @@ DxLibのパスをプロジェクトに設定してください。
 
 ## 📚 ワークシート一覧
 
-### [ワークシート01: Cannon クラス（砲台）](WORKSHEET_01_Cannon_Problem.md)
+### [ワークシート01: Cannon クラス（砲台）](WORKSHEET_01_Cannon_Problem.html)
 **学習内容:**
-- 三角関数（$\sin$, $\cos$）を使った角度から方向ベクトルへの変換
+- 三角関数（$$\sin$$, $$\cos$$）を使った角度から方向ベクトルへの変換
 - ベクトルのスカラー倍
 - ベクトルの加算
 
@@ -195,11 +200,11 @@ DxLibのパスをプロジェクトに設定してください。
 - `GetDirection()` - 角度から方向ベクトルを作る
 - `GetTipPosition()` - 砲身の先端位置を計算
 
-**👉 [ワークシート01の詳細はこちら](WORKSHEET_01_Cannon_Problem.md)**
+**👉 [ワークシート01の詳細はこちら](WORKSHEET_01_Cannon_Problem.html)**
 
 ---
 
-### [ワークシート02: Bullet クラス（弾）](WORKSHEET_02_Bullet_Problem.md)
+### [ワークシート02: Bullet クラス（弾）](WORKSHEET_02_Bullet_Problem.html)
 **学習内容:**
 - 等速運動と加速度運動
 - 重力による放物線運動
@@ -208,11 +213,11 @@ DxLibのパスをプロジェクトに設定してください。
 **実装する関数:**
 - `Update()` - 重力を考慮した放物線運動
 
-**👉 [ワークシート02の詳細はこちら](WORKSHEET_02_Bullet_Problem.md)**
+**👉 [ワークシート02の詳細はこちら](WORKSHEET_02_Bullet_Problem.html)**
 
 ---
 
-### [ワークシート03: Target クラス（的）](WORKSHEET_03_Target_Problem.md)
+### [ワークシート03: Target クラス（的）](WORKSHEET_03_Target_Problem.html)
 **学習内容:**
 - 静止オブジェクトの実装
 - 状態管理（当たり判定）
@@ -222,11 +227,11 @@ DxLibのパスをプロジェクトに設定してください。
 - `Update()` - 空の実装でOK
 - `Draw()` - 3重の円で的を表現
 
-**👉 [ワークシート03の詳細はこちら](WORKSHEET_03_Target_Problem.md)**
+**👉 [ワークシート03の詳細はこちら](WORKSHEET_03_Target_Problem.html)**
 
 ---
 
-### [ワークシート04: Stage クラス（当たり判定）](WORKSHEET_04_Stage_Problem.md)
+### [ワークシート04: Stage クラス（当たり判定）](WORKSHEET_04_Stage_Problem.html)
 **学習内容:**
 - 2点間の距離計算
 - 差ベクトルの利用
@@ -236,7 +241,7 @@ DxLibのパスをプロジェクトに設定してください。
 - `ShootBullet()` - 弾を発射する
 - `Bullet_vs_Target()` - 弾と的の当たり判定
 
-**👉 [ワークシート04の詳細はこちら](WORKSHEET_04_Stage_Problem.md)**
+**👉 [ワークシート04の詳細はこちら](WORKSHEET_04_Stage_Problem.html)**
 
 ---
 
@@ -256,7 +261,7 @@ DxLibのパスをプロジェクトに設定してください。
 
 ---
 
-## 🚀 発展課題
+## 🚀 発展課題 {#advanced}
 
 基本課題が完成したら、以下に挑戦してみましょう：
 
@@ -273,7 +278,7 @@ DxLibのパスをプロジェクトに設定してください。
 
 4. **的を動かす**
    - 左右に往復運動
-   - $\sin$ 波で上下運動
+   - $$\sin$$ 波で上下運動
 
 5. **パーティクル効果**
    - 当たったときに爆発エフェクト

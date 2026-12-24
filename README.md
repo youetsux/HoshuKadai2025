@@ -32,19 +32,19 @@ DxLibを使った砲台ゲームを作成しながら、以下の数学的概念
 
 課題は4つのワークシートに分かれています：
 
-1. [**ワークシート01: Cannon クラス（砲台）**](docs/WORKSHEET_01_Cannon_Problem.md)
+1. [**ワークシート01: Cannon クラス（砲台）**](https://youetsux.github.io/HoshuKadai2025/WORKSHEET_01_Cannon_Problem.html)
    - 三角関数、方向ベクトル、ベクトル加算
 
-2. [**ワークシート02: Bullet クラス（弾）**](docs/WORKSHEET_02_Bullet_Problem.md)
+2. [**ワークシート02: Bullet クラス（弾）**](https://youetsux.github.io/HoshuKadai2025/WORKSHEET_02_Bullet_Problem.html)
    - 放物線運動、重力加速度、速度と位置の更新
 
-3. [**ワークシート03: Target クラス（的）**](docs/WORKSHEET_03_Target_Problem.md)
+3. [**ワークシート03: Target クラス（的）**](https://youetsux.github.io/HoshuKadai2025/WORKSHEET_03_Target_Problem.html)
    - 静止オブジェクト、状態管理
 
-4. [**ワークシート04: Stage クラス（当たり判定）**](docs/WORKSHEET_04_Stage_Problem.md)
+4. [**ワークシート04: Stage クラス（当たり判定）**](https://youetsux.github.io/HoshuKadai2025/WORKSHEET_04_Stage_Problem.html)
    - 差ベクトル、2点間の距離、円の衝突判定
 
-詳細は [docs/index.md](docs/index.md) をご覧ください。
+詳細は [GitHub Pagesの課題案内](https://youetsux.github.io/HoshuKadai2025/) をご覧ください。
 
 ---
 

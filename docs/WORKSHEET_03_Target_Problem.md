@@ -1,3 +1,8 @@
+---
+layout: default
+permalink: /WORKSHEET_03_Target_Problem.html
+---
+
 # ワークシート03: Target クラス（的）- 穴埋め問題
 
 ---
@@ -307,9 +312,9 @@ unsigned int drawColor = isHit_ ? GetColor(100, 100, 100) : Color_;
 
 ## 📚 ナビゲーション
 
-- [🏠 トップページに戻る](index.md)
-- [⬅️ 前のワークシート: Bullet クラス（弾）](WORKSHEET_02_Bullet_Problem.md)
-- [➡️ 次のワークシート: Stage クラス（当たり判定）](WORKSHEET_04_Stage_Problem.md)
+- [🏠 トップページに戻る](./)
+- [⬅️ 前のワークシート: Bullet クラス（弾）](WORKSHEET_02_Bullet_Problem.html)
+- [➡️ 次のワークシート: Stage クラス（当たり判定）](WORKSHEET_04_Stage_Problem.html)
 
 ---
 
