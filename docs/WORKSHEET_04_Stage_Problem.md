@@ -57,7 +57,7 @@ $$\vec{r} = (p_{bx} - p_{tx},\ p_{by} - p_{ty})$$
 差ベクトルの長さが2点間の距離：
 
 $$
-d = |\vec{r}| = \sqrt{r_{x}^2 + r_{y}^2}
+d = \lVert\vec{r}\rVert = \sqrt{r_{x}^2 + r_{y}^2}
 $$
 
 **ステップ3: 判定**
@@ -185,7 +185,7 @@ void Stage::ShootBullet(Cannon* cannon)
 ### 計算手順の復習
 
 1. 差ベクトル: $$\vec{r} = \vec{p_b} - \vec{p_t}$$
-2. 距離: $$d = |\vec{r}|$$
+2. 距離: $$d = \lVert\vec{r}\rVert$$
 3. 判定: $$d \leq r_{b} + r_{t}$$
 
 ```cpp
